@@ -2,7 +2,6 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=utf-8\n"
 
-#, fuzzy
 msgctxt "field:farm.move.event,origin:"
 msgid "Origin"
 msgstr "Origen"
@@ -13,11 +12,11 @@ msgstr "Animal"
 
 msgctxt "field:sale.line,animal_location:"
 msgid "Animal Location"
-msgstr ""
+msgstr "Ubicació de l'animal"
 
 msgctxt "field:sale.line,animal_quantity:"
 msgid "Animal Quantity"
-msgstr ""
+msgstr "Nombre d'animals"
 
 msgctxt "field:sale.line,animal_type:"
 msgid "Animal Type"
@@ -37,7 +36,7 @@ msgstr "Moviments d'animals"
 
 msgctxt "model:stock.lot.cost_category,name:cost_category_sale_price"
 msgid "Sale Price"
-msgstr ""
+msgstr "Preu de venda"
 
 msgctxt "selection:sale.line,animal_type:"
 msgid ""
@@ -55,7 +54,14 @@ msgctxt "selection:sale.line,animal_type:"
 msgid "Individual"
 msgstr "Individu"
 
-#, fuzzy
 msgctxt "selection:sale.line,animal_type:"
 msgid "Male"
 msgstr "Mascle"
+
+msgctxt "model:ir.message,text:msg_weight_required_in_sale_move_event"
+msgid ""
+"The weigth in the Move Event \"%(event)s\" is required because it is a move "
+"of a sale."
+msgstr ""
+"Cal indicar el pes a l'esdeveniment de moviment \"%(event)s\" perquè el "
+"moviment correspon a una venda."
